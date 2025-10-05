@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,product_id,qty,unit_price
+O1001,2025-09-01,C001,P100,2,49.99
+O1002,2025-09-02,C002,P200,1,19.50
+O1003,2025-09-02,C001,P100,1,49.99
